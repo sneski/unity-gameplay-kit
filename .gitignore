@@ -1,0 +1,13 @@
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Build artifacts (if any tool generates them)
+bin/
+obj/
+
+# Unity package caches should not appear here, but safe to ignore
+Library/
+Temp/
+Logs/
